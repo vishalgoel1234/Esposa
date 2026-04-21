@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Esposa </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="heart-container"></div>
+    <!-- <div class="main-bg" id="mainBg"></div> -->
+
+
+
+<audio id="bgMusic">
+    <source src="kesariya.mp3" type="audio/mpeg">
+</audio>
+
+
+
+<canvas id="fireworks"></canvas>
+<div class="hearts"></div>
+
+<!-- SCREEN 1 -->
+<div id="screen1" class="card">
+    <div class="glass-shine"></div>
+    <h1> For Gulab Jamun ❤️</h1>
+    <p>I'm sorry 🥺 </p><br>
+    <button onclick="nextScreen()">Tap once</button>
+</div>
+
+<!-- SCREEN 2 -->
+<div id="screen2" class="card hidden">
+    <div class="glass-shine"></div>
+    <h2 id="typing"></h2>
+
+    
+    <button id="nextBtn" onclick="goToScreen3()" class="hidden">
+        Next ➡️
+    </button>
+</div>
+</div>
+
+<!-- SCREEN 3 -->
+<div id="screen3" class="card hidden">
+    <div class="glass-shine"></div>
+    <h2> Meri Esposa  ❤️</h2>
+
+    <div class="memory-section">
+
+    <!-- BLUR BACKGROUND -->
+    <div class="bg-image" id="bgImage"></div>
+
+    <!-- MAIN SLIDER -->
+    <div class="slider">
+        <img src="a.jpg" class="active">
+        <img src="b.jpg">
+        <img src="c.jpg">
+        <img src="d.jpg">
+        <img src="e.jpg">
+        <img src="g.jpg">
+    </div>
+
+</div>
+
+    <p id="timer"></p>
+
+    <h3>Please Maan jao na  🥺</h3>
+
+    <div class="btns">
+        <button onclick="yes()">Yes ❤️</button>
+        <button onclick="no()" id="noBtn">No 💔</button>
+    </div>
+
+    <p id="response"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
